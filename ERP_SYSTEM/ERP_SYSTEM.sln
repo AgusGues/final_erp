@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ERP_SYSTEM", "ERP_SYSTEM.csproj", "{8A3C2869-FA13-496A-BF03-80BEE3FB9BB3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A3C2869-FA13-496A-BF03-80BEE3FB9BB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A3C2869-FA13-496A-BF03-80BEE3FB9BB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A3C2869-FA13-496A-BF03-80BEE3FB9BB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A3C2869-FA13-496A-BF03-80BEE3FB9BB3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1044900-C8E1-4F3B-A729-E54A8DC88F47}
+	EndGlobalSection
+EndGlobal
