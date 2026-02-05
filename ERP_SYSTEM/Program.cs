@@ -26,9 +26,13 @@ builder.Services.AddScoped<GenericRepository>();
 
 // --- Module ---
 builder.Services.AddScoped<ItemModule>();
+builder.Services.AddScoped<CompanyModule>();
+builder.Services.AddScoped<NumberSequenceModule>();
 
 // --- Service ---
 builder.Services.AddScoped<ItemService>();
+builder.Services.AddScoped<CompanyService>();
+builder.Services.AddScoped<NumberGeneratorService>();
 
 var app = builder.Build();
 

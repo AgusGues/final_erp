@@ -19,5 +19,11 @@ namespace ERP_SYSTEM.Repositories
         {
             return _conn.Execute(sql, param, transaction);
         }
+
+        public T QuerySingle<T>(string sql, object param = null)
+        {
+            return _conn.QuerySingleOrDefault<T>(sql, param);
+        }
+
     }
 }
