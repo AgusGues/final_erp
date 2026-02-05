@@ -1,0 +1,83 @@
+﻿@{
+    ViewData["Title"] = "Items";
+}
+
+<div class="container mt-4">
+    <h2>Items</h2>
+
+    <div class="row mb-3">
+        <div class="col-md-4">
+            <input type="text" id="searchInput" class="form-control" placeholder="Search item...">
+        </div>
+        <div class="col-md-2">
+            <button class="btn btn-primary" id="btnSearch">Search</button>
+        </div>
+        <div class="col-md-2">
+            <button class="btn btn-success" id="btnAdd">Add Item</button>
+        </div>
+    </div>
+
+    <div id="alertContainer"></div>
+
+    <table class="table table-bordered">
+        <thead class="table-light">
+            <tr>
+                <th>Item Code</th>
+                <th>Item Name</th>
+                <th>Unit</th>
+                <th>Type</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="itemTableBody"></tbody>
+    </table>
+
+    <nav>
+        <ul class="pagination" id="pagination"></ul>
+    </nav>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="modalItem" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form id="itemForm">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Add Item</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="itemId">
+                    <div class="mb-3">
+                        <label for="itemCode" class="form-label">Item Code</label>
+                        <input type="text" id="itemCode" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="itemName" class="form-label">Item Name</label>
+                        <input type="text" id="itemName" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="itemType" class="form-label">Item Type</label>
+                        <select id="itemType" class="form-control">
+                            <option value="Inventory">Inventory</option>
+                            <option value="Service">Service</option>
+                            <option value="Package">Package</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="baseUnitId" class="form-label">Base Unit ID</label>
+                        <input type="number" id="baseUnitId" class="form-control" required>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary" id="btnSave">Save</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/item.js"></script>
+}
